@@ -1,0 +1,62 @@
+/* LabSteward Design System — OKLCH Perceptual Tokens */
+/* Aesthetic: Swiss Lab Instrument / Editorial Precision */
+
+:root {
+  /* Surface & Canvas */
+  --bg-canvas: oklch(0.985 0.004 95);
+  --bg-rail: oklch(0.964 0.006 95);
+  --bg-surface: oklch(1 0 0);
+  --bg-subtle: oklch(0.952 0.007 95);
+  --bg-hover: oklch(0.938 0.009 95);
+
+  /* Ink & Typography */
+  --ink-primary: oklch(0.20 0.015 250);
+  --ink-secondary: oklch(0.45 0.014 250);
+  --ink-muted: oklch(0.60 0.012 250);
+  --ink-inverse: oklch(0.99 0.002 95);
+
+  /* Hairlines & Borders */
+  --border-hairline: oklch(0.90 0.008 95);
+  --border-strong: oklch(0.82 0.012 250);
+  --border-focus: oklch(0.45 0.12 225);
+
+  /* Brand & Instrument Accent (Deep Lab Teal-Cobalt) */
+  --accent: oklch(0.45 0.12 225);
+  --accent-hover: oklch(0.39 0.13 225);
+  --accent-soft: oklch(0.94 0.03 225);
+  --accent-ink: oklch(0.34 0.11 225);
+
+  /* Semantic Statuses (Harmonized OKLCH Chroma) */
+  --status-ok: oklch(0.50 0.14 155);
+  --status-ok-bg: oklch(0.95 0.035 155);
+  --status-ok-border: oklch(0.84 0.07 155);
+
+  --status-warn: oklch(0.60 0.15 70);
+  --status-warn-bg: oklch(0.96 0.04 75);
+  --status-warn-border: oklch(0.86 0.08 75);
+
+  --status-alert: oklch(0.53 0.18 25);
+  --status-alert-bg: oklch(0.95 0.04 25);
+  --status-alert-border: oklch(0.85 0.08 25);
+
+  --status-info: oklch(0.48 0.11 245);
+  --status-info-bg: oklch(0.95 0.03 245);
+  --status-info-border: oklch(0.85 0.06 245);
+
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'IBM Plex Mono', 'Noto Sans TC', monospace;
+
+  /* Spacing & Radii */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+
+  /* Motion */
+  --ease-instrument: cubic-bezier(0.2, 0, 0, 1);
+  --duration-fast: 150ms;
+  --duration-normal: 220ms;
+
+  /* Elevation (restraint: hairline + crisp whisper shadow for popovers only) */
+  --shadow-popover: 0 8px 24px -4px oklch(0.20 0.02 250 / 0.08), 0 2px 6px -1px oklch(0.20 0.02 250 / 0.04);
+}
