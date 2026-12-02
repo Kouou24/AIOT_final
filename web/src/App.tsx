@@ -1,5 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import {
+  BookOpen,
   Boxes,
   CheckCircle2,
   ClipboardCheck,
@@ -11,6 +12,7 @@ import {
 } from 'lucide-react';
 import { AgentChatView } from './components/AgentChatView';
 import { AuditView } from './components/AuditView';
+import { GuideView } from './components/GuideView';
 import { InventoryView } from './components/InventoryView';
 import { ProcurementView } from './components/ProcurementView';
 import { ValuationView } from './components/ValuationView';
@@ -266,6 +268,7 @@ export function App() {
       icon: <ClipboardCheck size={16} />,
       badge: pendingCount > 0 ? pendingCount : undefined,
     },
+    { id: 'guide', label: '使用說明與權限', module: 'Guide', icon: <BookOpen size={16} /> },
   ];
 
   const currentNav = navItems.find((n) => n.id === activeTab)!;
@@ -394,6 +397,13 @@ export function App() {
                 approvals={approvals}
                 auditLogs={auditLogs}
                 onDecideApproval={handleDecideApproval}
+              />
+            )}
+            {activeTab === 'guide' && (
+              <GuideView
+                role={role}
+                onSwitchRole={setRole}
+                onNavigate={setActiveTab}
               />
             )}
           </div>
